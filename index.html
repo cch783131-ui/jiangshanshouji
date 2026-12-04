@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江山手机</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --fg: #1c1c1c;
+    --muted: #6b6b6b;
+    --line: #e2e2dd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141414; --fg: #ededed; --muted: #9a9a9a; --line: #2a2a2a; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { width: 100%; max-width: 480px; }
+  h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0 0 6px;
+    letter-spacing: 0.01em;
+  }
+  .sub {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0 0 28px;
+    font-variant-numeric: tabular-nums;
+  }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 28px 0;
+  }
+  p { margin: 0 0 12px; font-size: 15px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  footer {
+    margin-top: 40px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>江山手机</h1>
+  <p class="sub">jiangshanshouji.loc.cc</p>
+
+  <p>一个自己留着的门牌号，暂时没有正式用途。</p>
+  <p class="muted">服务器是闲的，域名是真的。</p>
+
+  <hr>
+
+  <p class="muted">如果你是通过链接过来的，那大概率是走错了地方。</p>
+
+  <footer>© <span id="y"></span> · 保留域名</footer>
+</main>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
